@@ -4,10 +4,6 @@
 
 PredictiveHR is an intelligent HR Churn Prediction System that helps organizations predict whether an employee is likely to resign or stay in the company. The system uses machine learning algorithms to analyze various employee metrics and provide actionable insights for HR teams.
 
-## 🔗 Repository
-
-[https://github.com/NavvAbhishek/PredictiveHR.git](https://github.com/NavvAbhishek/PredictiveHR.git)
-
 ## ✨ Features
 
 - **Employee Churn Prediction**: Predict resignation probability using machine learning
@@ -57,7 +53,7 @@ PredictiveHR is an intelligent HR Churn Prediction System that helps organizatio
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/NavvAbhishek/PredictiveHR.git
+   git clone https://github.com/SamithShashika71/PredictiveHR.git
    cd PredictiveHR
    ```
 
@@ -168,7 +164,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **NavvAbhishek** - *Initial work* - [GitHub Profile](https://github.com/NavvAbhishek)
+- **Samith Shashika** - *Initial work* - [GitHub Profile](https://github.com/SamithShashika71)
 
 ## 🆘 Support
 
