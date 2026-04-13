@@ -53,7 +53,7 @@ PredictiveHR is an intelligent HR Churn Prediction System that helps organizatio
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/SamithShashika71/PredictiveHR.git
+   git clone https://github.com/samith-shashika/PredictiveHR.git
    cd PredictiveHR
    ```
 
@@ -164,7 +164,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- **Samith Shashika** - *Initial work* - [GitHub Profile](https://github.com/SamithShashika71)
+- **Samith Shashika** - *Initial work* - [GitHub Profile](https://github.com/samith-shashika)
 
 ## 🆘 Support
 
